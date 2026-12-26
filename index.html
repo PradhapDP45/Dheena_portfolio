@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dheena — Creative Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <canvas id="scroll-canvas" aria-hidden="true"></canvas>
+
+  <main class="page">
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero__inner">
+        <div class="navbar-wrap">
+          <header class="navbar">
+            <a href="#home" class="brand">Dheena</a>
+
+            <nav class="nav" aria-label="Primary navigation">
+              <a href="#home" class="nav__link">Home</a>
+              <a href="#about" class="nav__link">About</a>
+              <a href="#projects" class="nav__link">Projects</a>
+              <a href="#skills" class="nav__link">Skills</a>
+              <a href="#resume" class="nav__link">Resume</a>
+            </nav>
+
+            <div class="navbar__actions">
+              <a href="#contact" class="pill-btn pill-btn--light navbar__cta">
+                <span>Get in touch</span>
+                <span class="pill-btn__icon" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none">
+                    <path d="M3.5 8h9m0 0-3.25-3.25M12.5 8l-3.25 3.25" stroke="currentColor" stroke-width="1.6"
+                      stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </a>
+
+              <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu"
+                aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+              </button>
+            </div>
+          </header>
+
+          <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" hidden>
+            <a href="#home" class="mobile-menu__link">Home</a>
+            <a href="#about" class="mobile-menu__link">About</a>
+            <a href="#projects" class="mobile-menu__link">Projects</a>
+            <a href="#skills" class="mobile-menu__link">Skills</a>
+            <a href="#resume" class="mobile-menu__link">Resume</a>
+          </nav>
+        </div>
+
+        <div class="hero__middle">
+          <div class="hero__headline-wrap">
+            <p class="hero__eyebrow">Hey, I'm a</p>
+            <h1 class="hero__title">
+              Creative<br />
+              Designer
+            </h1>
+          </div>
+
+          <div class="hero__aside">
+            <h2 class="hero__subhead">
+              Great design should<br />
+              feel invisible.
+            </h2>
+            <p class="hero__desc">
+              From logo to language, I build brands that connect and convert.
+            </p>
+          </div>
+        </div>
+
+        <div class="hero__pillars" aria-label="Core disciplines">
+          <div class="pillar">
+            <span class="pillar__num">#01</span>
+            <span class="pillar__label">Brand Strategy</span>
+          </div>
+          <div class="pillar">
+            <span class="pillar__num">#02</span>
+            <span class="pillar__label">Brand Identity Design</span>
+          </div>
+          <div class="pillar">
+            <span class="pillar__num">#03</span>
+            <span class="pillar__label">Packaging Design</span>
+          </div>
+          <div class="pillar">
+            <span class="pillar__num">#04</span>
+            <span class="pillar__label">Creative Direction</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- <section class="brands" aria-label="Trusted brands">
+      <div class="container brands__inner">
+        <p class="brands__caption">
+          Trusted by Brands I've<br />
+          Helped Shape
+        </p>
+
+        <ul class="brands__list">
+          <li class="brands__item">
+            <svg class="brands__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2.2" />
+            </svg>
+            <span>Supa Blox</span>
+          </li>
+
+          <li class="brands__item">
+            <svg class="brands__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M5 4h14l-5.6 8L19 20H5l5.6-8L5 4Z" />
+            </svg>
+            <span>Hype Blox</span>
+          </li>
+
+          <li class="brands__item">
+            <svg class="brands__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="2" />
+              <path d="M12 3.5A8.5 8.5 0 0 1 12 20.5V3.5Z" fill="currentColor" />
+            </svg>
+            <span>Frame Blox</span>
+          </li>
+
+          <li class="brands__item">
+            <svg class="brands__icon brands__icon--wide" viewBox="0 0 32 24" fill="currentColor" aria-hidden="true">
+              <circle cx="11" cy="12" r="7.5" />
+              <circle cx="21" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="2" />
+            </svg>
+            <span>Ultra Blox</span>
+          </li>
+        </ul>
+      </div>
+    </section> -->
+
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container about__inner">
+        <div class="about__header">
+          <div class="about__left">
+            <p class="about__eyebrow">About Me</p>
+            <h2 class="about__title">
+              Designing With Passion,<br />
+              Creating With Purpose.
+            </h2>
+          </div>
+
+          <div class="about__right">
+            <p class="about__desc">
+              Creative and detail-oriented Fashion Designer with 2+ years of experience in Menswear and Kidswear.
+              Skilled in creating innovative designs, developing prints, CADs, and turning ideas into market-ready
+              products. I believe in designing with purpose and delivering quality.
+            </p>
+          </div>
+        </div>
+
+        <div class="about__stats">
+          <article class="stat-card">
+            <span class="stat-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="13" r="7.5" stroke="currentColor" stroke-width="1.8" />
+                <path d="M12 9.5V13l2.5 1.5M9.5 3.5h5M12 3.5v2" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <div class="stat-card__body">
+              <h3 class="stat-card__value">2+ Years</h3>
+              <p class="stat-card__label">Experience</p>
+            </div>
+          </article>
+
+          <article class="stat-card">
+            <span class="stat-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M8.5 4.5 5 6.5 3.5 11l3 1.2.8-2.2V19.5h9.4V10l.8 2.2 3-1.2L19 6.5l-3.5-2a3.8 3.8 0 0 1-7 0Z"
+                  stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <div class="stat-card__body">
+              <h3 class="stat-card__value">Menswear</h3>
+              <p class="stat-card__label">Specialization</p>
+            </div>
+          </article>
+
+          <article class="stat-card">
+            <span class="stat-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12.5" r="7.5" stroke="currentColor" stroke-width="1.8" />
+                <path d="M12 5c-.7-1.6.5-2.6 1.8-2.3M9.5 11.5h.01M14.5 11.5h.01M9.5 15a3.2 3.2 0 0 0 5 0"
+                  stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <div class="stat-card__body">
+              <h3 class="stat-card__value">Kidswear</h3>
+              <p class="stat-card__label">Expertise</p>
+            </div>
+          </article>
+
+          <article class="stat-card">
+            <span class="stat-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M14.5 4.5 19.5 9.5M5 19l4.2-1 9.3-9.3a1.5 1.5 0 0 0 0-2.1l-1.1-1.1a1.5 1.5 0 0 0-2.1 0L6 14.8 5 19Z"
+                  stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <div class="stat-card__body">
+              <h3 class="stat-card__value">Print &amp; CAD</h3>
+              <p class="stat-card__label">Development</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Behind the Designs & Showcase -->
+
+
+
+    <section id="projects" class="showcase">
+      <div class="container showcase__inner">
+        <div class="showcase__header">
+          <div class="showcase__left">
+            <p class="showcase__eyebrow">Behind the Designs</p>
+            <h2 class="showcase__title">
+              Shaping<br />
+              Experiences That<br />
+              Make Life Simpler
+            </h2>
+          </div>
+
+          <div class="showcase__right">
+            <p class="showcase__lead">
+              I'm a product designer focused on building clean, intuitive interfaces that solve real-world problems.
+            </p>
+
+            <div class="showcase__cta-row">
+              <p class="showcase__cta-note">
+                Let's Build Something<br />
+                Meaningful Together
+              </p>
+
+              <a href="#contact" class="pill-btn pill-btn--accent">
+                <span>Get in touch</span>
+                <span class="pill-btn__icon" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none">
+                    <path d="M3.5 8h9m0 0-3.25-3.25M12.5 8l-3.25 3.25" stroke="currentColor" stroke-width="1.6"
+                      stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase__grid">
+          <article class="card">
+            <img src="assets/card-jacket.jpg" alt="Minimalist black puffer jacket hanging on a chrome rail"
+              loading="lazy" />
+          </article>
+
+          <article class="card">
+            <img src="assets/card-headphones.jpg"
+              alt="Monochrome side-profile portrait wearing silver over-ear headphones" loading="lazy" />
+          </article>
+
+          <article class="card">
+            <img src="assets/card-bottle.jpg" alt="Minimalist dark glass pump bottle balanced on sculpted stones"
+              loading="lazy" />
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Brands Worked On -->
+    <section id="skills" class="skills">
+      <div class="container skills__inner">
+        <div class="skills__col">
+          <p class="section-eyebrow">My Skills</p>
+
+          <ul class="skills__list">
+            <li class="skill-item">
+              <div class="skill-item__head">
+                <span class="skill-item__name">Adobe Illustrator</span>
+                <span class="skill-item__pct">95%</span>
+              </div>
+              <div class="skill-item__track" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"
+                aria-label="Adobe Illustrator 95%">
+                <span class="skill-item__fill" style="--skill-pct: 95%;"></span>
+              </div>
+            </li>
+
+            <li class="skill-item">
+              <div class="skill-item__head">
+                <span class="skill-item__name">Adobe Photoshop</span>
+                <span class="skill-item__pct">90%</span>
+              </div>
+              <div class="skill-item__track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"
+                aria-label="Adobe Photoshop 90%">
+                <span class="skill-item__fill" style="--skill-pct: 90%;"></span>
+              </div>
+            </li>
+
+            <li class="skill-item">
+              <div class="skill-item__head">
+                <span class="skill-item__name">Fashion Illustration</span>
+                <span class="skill-item__pct">90%</span>
+              </div>
+              <div class="skill-item__track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"
+                aria-label="Fashion Illustration 90%">
+                <span class="skill-item__fill" style="--skill-pct: 90%;"></span>
+              </div>
+            </li>
+
+            <li class="skill-item">
+              <div class="skill-item__head">
+                <span class="skill-item__name">CAD Development</span>
+                <span class="skill-item__pct">95%</span>
+              </div>
+              <div class="skill-item__track" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"
+                aria-label="CAD Development 95%">
+                <span class="skill-item__fill" style="--skill-pct: 95%;"></span>
+              </div>
+            </li>
+
+            <li class="skill-item">
+              <div class="skill-item__head">
+                <span class="skill-item__name">Print Design</span>
+                <span class="skill-item__pct">98%</span>
+              </div>
+              <div class="skill-item__track" role="progressbar" aria-valuenow="98" aria-valuemin="0" aria-valuemax="100"
+                aria-label="Print Design 98%">
+                <span class="skill-item__fill" style="--skill-pct: 98%;"></span>
+              </div>
+            </li>
+
+            <li class="skill-item">
+              <div class="skill-item__head">
+                <span class="skill-item__name">Tech Packs</span>
+                <span class="skill-item__pct">85%</span>
+              </div>
+              <div class="skill-item__track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"
+                aria-label="Tech Packs 85%">
+                <span class="skill-item__fill" style="--skill-pct: 85%;"></span>
+              </div>
+            </li>
+
+            <li class="skill-item">
+              <div class="skill-item__head">
+                <span class="skill-item__name">Trend Research</span>
+                <span class="skill-item__pct">90%</span>
+              </div>
+              <div class="skill-item__track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"
+                aria-label="Trend Research 90%">
+                <span class="skill-item__fill" style="--skill-pct: 90%;"></span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="worked-brands__col">
+          <p class="section-eyebrow">Brands I Have Worked On</p>
+
+          <div class="worked-brands__grid">
+            <div class="worked-brand worked-brand--easybuy">easybuy</div>
+            <div class="worked-brand worked-brand--babyshop">babyshop</div>
+            <div class="worked-brand worked-brand--zudio">ZUDIO</div>
+            <div class="worked-brand worked-brand--jockey">JOCKEY</div>
+            <div class="worked-brand worked-brand--pico">PICO</div>
+            <div class="worked-brand worked-brand--dmart">D&amp;Mart</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Design Process & Tools -->
+    <section class="process" aria-label="My design process and tools">
+      <div class="container process__inner">
+        <div class="process__block">
+          <p class="section-eyebrow section-eyebrow--center">My Design Process</p>
+
+          <ol class="process__steps">
+            <li class="process-step">
+              <span class="process-step__circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8" />
+                  <path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="process-step__label">Research</span>
+            </li>
+
+            <li class="process__arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none">
+                <path d="M3 8h10m0 0-3.2-3.2M13 8l-3.2 3.2" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </li>
+
+            <li class="process-step">
+              <span class="process-step__circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="5.5" y="4" width="13" height="16" rx="2" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M9 8.5h6M9 12h6M9 15.5h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="process-step__label">Mood Board</span>
+            </li>
+
+            <li class="process__arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none">
+                <path d="M3 8h10m0 0-3.2-3.2M13 8l-3.2 3.2" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </li>
+
+            <li class="process-step">
+              <span class="process-step__circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 4a8 8 0 1 0 0 16c1.2 0 1.8-.9 1.4-1.9-.3-.8.2-1.6 1.1-1.6H16a4 4 0 0 0 4-4c0-4.4-3.6-8.5-8-8.5Z"
+                    stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                  <circle cx="8.5" cy="10.5" r="1" fill="currentColor" />
+                  <circle cx="11.5" cy="8" r="1" fill="currentColor" />
+                  <circle cx="15" cy="10" r="1" fill="currentColor" />
+                </svg>
+              </span>
+              <span class="process-step__label">Color Palette</span>
+            </li>
+
+            <li class="process__arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none">
+                <path d="M3 8h10m0 0-3.2-3.2M13 8l-3.2 3.2" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </li>
+
+            <li class="process-step">
+              <span class="process-step__circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4.5 19.5 8 18.7 18.6 8.1a1.8 1.8 0 0 0 0-2.6l-.1-.1a1.8 1.8 0 0 0-2.6 0L5.3 16l-.8 3.5Z"
+                    stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                  <path d="m14 7.3 2.7 2.7" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+              </span>
+              <span class="process-step__label">Sketch</span>
+            </li>
+
+            <li class="process__arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none">
+                <path d="M3 8h10m0 0-3.2-3.2M13 8l-3.2 3.2" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </li>
+
+            <li class="process-step">
+              <span class="process-step__circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="4.5" y="5.5" width="15" height="10" rx="1.5" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M2.5 18.5h19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="process-step__label">CAD</span>
+            </li>
+
+            <li class="process__arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none">
+                <path d="M3 8h10m0 0-3.2-3.2M13 8l-3.2 3.2" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </li>
+
+            <li class="process-step">
+              <span class="process-step__circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="7" cy="7.5" r="2.5" stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="7" cy="16.5" r="2.5" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M9.2 8.8 19 15.5M9.2 15.2 19 8.5" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="process-step__label">Sampling</span>
+            </li>
+
+            <li class="process__arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none">
+                <path d="M3 8h10m0 0-3.2-3.2M13 8l-3.2 3.2" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </li>
+
+            <li class="process-step">
+              <span class="process-step__circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M8.5 5 5 7l-1.5 4.2 3 1.2.8-2.2V19h9.4v-8.8l.8 2.2 3-1.2L19 7l-3.5-2a3.8 3.8 0 0 1-7 0Z"
+                    stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="process-step__label">Final Product</span>
+            </li>
+          </ol>
+        </div>
+
+        <div class="tools__block">
+          <p class="section-eyebrow section-eyebrow--center">Tools I Use</p>
+
+          <ul class="tools__grid">
+            <li class="tool-item">
+              <span class="tool-badge tool-badge--ai" aria-hidden="true">Ai</span>
+              <span class="tool-item__label">Illustrator</span>
+            </li>
+
+            <li class="tool-item">
+              <span class="tool-badge tool-badge--ps" aria-hidden="true">Ps</span>
+              <span class="tool-item__label">Photoshop</span>
+            </li>
+
+            <li class="tool-item">
+              <span class="tool-badge tool-badge--clo" aria-hidden="true">CLO</span>
+              <span class="tool-item__label">CLO 3D</span>
+            </li>
+
+            <li class="tool-item">
+              <span class="tool-badge tool-badge--figma" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M9 3.5h3v5.5H9a2.75 2.75 0 1 1 0-5.5Zm3 0h3a2.75 2.75 0 1 1 0 5.5h-3V3.5Zm-3 5.5h3v5.5H9a2.75 2.75 0 1 1 0-5.5Zm0 5.5h3v2.75a2.75 2.75 0 1 1-3-2.75Zm5.75-2.75a2.75 2.75 0 1 1-5.5 0 2.75 2.75 0 0 1 5.5 0Z"
+                    fill="currentColor" />
+                </svg>
+              </span>
+              <span class="tool-item__label">Figma</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume & Contact Section -->
+    <section id="resume" class="resume" aria-label="Resume and contact">
+      <div class="container resume__inner">
+        <div class="resume__intro">
+          <p class="section-eyebrow">My Resume</p>
+          <p class="resume__copy">
+            Want to know more about me? Download my resume and check my experience and skills.
+          </p>
+
+          <a href="assets/Dheena-Resume.pdf" download="Dheena-Resume.pdf" class="pill-btn pill-btn--accent resume__btn">
+            <span>Download Resume</span>
+            <span class="pill-btn__icon" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none">
+                <path d="M8 3.25v8.5m0 0-3.25-3.25M8 11.75l3.25-3.25" stroke="currentColor" stroke-width="1.6"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <a href="assets/Dheena-Resume.pdf" download="Dheena-Resume.pdf" class="resume-doc"
+          aria-label="Download Dheena Resume PDF">
+          <span class="resume-doc__bar" aria-hidden="true"></span>
+          <span class="resume-doc__line resume-doc__line--lg" aria-hidden="true"></span>
+          <span class="resume-doc__line" aria-hidden="true"></span>
+          <span class="resume-doc__line" aria-hidden="true"></span>
+          <span class="resume-doc__line resume-doc__line--md" aria-hidden="true"></span>
+          <span class="resume-doc__line" aria-hidden="true"></span>
+          <span class="resume-doc__badge">PDF</span>
+        </a>
+
+        <div id="contact" class="resume__contact">
+          <p class="section-eyebrow">Let's Work Together</p>
+          <p class="resume__copy">
+            Have a project in mind or want to collaborate? I'd love to hear from you.
+          </p>
+
+          <ul class="contact-list">
+            <li class="contact-item">
+              <span class="contact-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="3.5" y="5.5" width="17" height="13" rx="2.2" stroke="currentColor" stroke-width="1.8" />
+                  <path d="m4.5 7 7.5 5.5L19.5 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+              <a href="mailto:dheenadhayalan22@gmail.com" class="contact-item__text">dheenadhayalan22@gmail.com</a>
+            </li>
+
+            <li class="contact-item">
+              <span class="contact-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M6.6 4.5h3l1.4 3.6-1.8 1.4a13.5 13.5 0 0 0 5.3 5.3l1.4-1.8 3.6 1.4v3a1.8 1.8 0 0 1-2 1.8A15.4 15.4 0 0 1 4.8 6.5a1.8 1.8 0 0 1 1.8-2Z"
+                    stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <a href="tel:+919629205840" class="contact-item__text">+91 9629205840</a>
+            </li>
+
+            <li class="contact-item">
+              <span class="contact-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 20.5s6-5.3 6-10.2a6 6 0 1 0-12 0c0 4.9 6 10.2 6 10.2Z" stroke="currentColor"
+                    stroke-width="1.8" stroke-linejoin="round" />
+                  <circle cx="12" cy="10.3" r="2.2" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+              </span>
+              <span class="contact-item__text">Coimbatore, Tamil Nadu, India</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
